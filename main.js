@@ -1,5 +1,5 @@
 /* =========================================================
-   Configuração — edite aqui
+   Configuração: edite aqui
    ========================================================= */
 const CONFIG = {
   // WhatsApp comercial: apenas dígitos, com 55 + DDD. Ex.: "5519999999999".
@@ -99,3 +99,12 @@ if (!reduce && "IntersectionObserver" in window) {
   }, { threshold: 0.6 });
   counters.forEach((el) => cio.observe(el));
 }
+
+/* ---------- Voltar ao topo ---------- */
+document.querySelectorAll('a[href="#topo"]').forEach((a) =>
+  a.addEventListener("click", (e) => {
+    e.preventDefault();
+    window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    history.replaceState(null, "", location.pathname);
+  })
+);

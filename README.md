@@ -1,4 +1,4 @@
-# Samara Mattos — Portfólio / Media Kit
+# Samara Mattos · Portfólio e Media Kit
 
 Site estático (HTML + CSS + JS puro), publicado via GitHub Pages.
 
