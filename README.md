@@ -33,7 +33,7 @@ Cada espaço de foto tem `data-photo="..."`. Para trocar um placeholder, substit
 Exporte em WebP, ~1600px no lado maior, < 250 KB cada.
 
 ## Pendências com a cliente
-- Número de WhatsApp comercial
+- ~~Número de WhatsApp comercial~~ (configurado: 19 98268 8104)
 - Fotos, logo (se houver) e media kit
 - Confirmar ano de início da parceria Amale (briefing: 2020; legenda do Instagram: 2019)
 - Depoimentos de lojistas (opcional, aumenta conversão)

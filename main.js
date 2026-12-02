@@ -4,7 +4,7 @@
 const CONFIG = {
   // WhatsApp comercial: apenas dígitos, com 55 + DDD. Ex.: "5519999999999".
   // Enquanto estiver vazio, o botão de WhatsApp fica oculto.
-  whatsapp: "",
+  whatsapp: "5519982688104",
   whatsappMessage: "Olá, Samara! Vi seu portfólio e gostaria de receber uma proposta para a minha marca/loja: ",
 };
 
@@ -13,7 +13,7 @@ document.documentElement.classList.add("js");
 /* ---------- WhatsApp ---------- */
 if (CONFIG.whatsapp) {
   const href = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(CONFIG.whatsappMessage)}`;
-  document.querySelectorAll(".js-whatsapp").forEach((a) => {
+  document.querySelectorAll(".js-whatsapp, .js-whatsapp-link").forEach((a) => {
     a.href = href;
     a.hidden = false;
   });
