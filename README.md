@@ -23,12 +23,23 @@ Cada espaço de foto tem `data-photo="..."`. Para trocar um placeholder, substit
 
 (No hero, use `fetchpriority="high"` e **não** use `loading="lazy"`.)
 
-| `data-photo` | Proporção | Sugestão |
-|---|---|---|
-| `hero` | 3:4 (retrato) | Retrato editorial principal |
-| `sobre`, `sobre-2` | 4:5 e 1:1 | Bastidores / provador |
-| `case-amale`, `case-dynamo`, `case-penaareia`, `case-lelita` | 4:5 | Foto de cada campanha |
-| `reel-1` … `reel-4` | 9:16 | Capa de cada reel (link já configurado) |
+| Código | `data-photo` | Proporção | Conteúdo |
+|---|---|---|---|
+| F01 | `hero` | 3:4 vertical | Retrato editorial principal |
+| F02 | `sobre` | 4:5 vertical | Bastidores / foto pessoal |
+| F03 | `sobre-2` | 1:1 quadrada | Ela num provador |
+| F04 | `case-amale` | 4:5 | Amale |
+| F05 | `case-dynamo` | 4:5 | Dynamo Hair |
+| F06 | `case-penaareia` | 4:5 | Pé na Areia |
+| F07 | `case-lelita` | 4:5 | Lelita Semijoias |
+| V01 | `reel-1` | 9:16 | Reel Pé na Areia (vídeo ou capa) |
+| V02 | `reel-2` | 9:16 | Reel Dynamo Hair |
+| V03 | `reel-3` | 9:16 | Reel Lelita |
+| V04 | `reel-4` | 9:16 | Provador Amale |
+
+Opcionais: L01 logo dela, L02+ logos das marcas, F08 foto horizontal para o preview de link, G01+ fotos extras para uma galeria, D01+ depoimentos, M01 media kit.
+
+Arquivos originais vão em `_entrada/` (fora do git), com o código no nome: `F01.jpg`, `V01.mp4`.
 
 Exporte em WebP, ~1600px no lado maior, < 250 KB cada.
 

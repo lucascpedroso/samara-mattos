@@ -1,3 +1,5 @@
 .DS_Store
 # briefing contém dados privados — não publicar
 *.numbers
+# arquivos originais enviados (não publicar)
+_entrada/
