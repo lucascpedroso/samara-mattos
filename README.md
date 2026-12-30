@@ -37,6 +37,8 @@ Cada espaço de foto tem `data-photo="..."`. Para trocar um placeholder, substit
 | V03 | `reel-3` | 9:16 | Reel Lelita |
 | V04 | `reel-4` | 9:16 | Provador Amale |
 
+**Status (30/12/2026):** F01 a F08, V01 a V04 e G01 a G08 já estão no site (`assets/img`, `assets/video`). Logo criado em `assets/logo/`. Logos de marcas: só Amale, Cambuí Outlet e Dynamo (`assets/img/marcas/`).
+
 Opcionais: L01 logo dela, L02+ logos das marcas, F08 foto horizontal para o preview de link, G01+ fotos extras para uma galeria, D01+ depoimentos, M01 media kit.
 
 Arquivos originais vão em `_entrada/` (fora do git), com o código no nome: `F01.jpg`, `V01.mp4`.
@@ -45,6 +47,6 @@ Exporte em WebP, ~1600px no lado maior, < 250 KB cada.
 
 ## Pendências com a cliente
 - ~~Número de WhatsApp comercial~~ (configurado: 19 98268 8104)
-- Fotos, logo (se houver) e media kit
+- Logos das demais marcas parceiras (Pé na Areia, Lelita, Ellen Marques…)
 - Confirmar ano de início da parceria Amale (briefing: 2020; legenda do Instagram: 2019)
 - Depoimentos de lojistas (opcional, aumenta conversão)

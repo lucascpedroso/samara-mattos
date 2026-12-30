@@ -21,10 +21,12 @@
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/hero.webp" fetchpriority="high">
   <link rel="stylesheet" href="styles.css">
 
   <script type="application/ld+json">
@@ -38,6 +40,7 @@
     "jobTitle": "Fashion Influencer, Modelo e Criadora de Conteúdo",
     "description": "Especialista em conectar pessoas a marcas e marcas a pessoas.",
     "url": "https://lucascpedroso.github.io/samara-mattos/",
+    "image": "https://lucascpedroso.github.io/samara-mattos/assets/img/hero.webp",
     "email": "mailto:aninhatmattos651@gmail.com",
     "telephone": "+55 19 98268 8104",
     "address": { "@type": "PostalAddress", "addressLocality": "Hortolândia", "addressRegion": "SP", "addressCountry": "BR" },
@@ -55,7 +58,7 @@
   <header class="nav">
     <div class="nav__inner">
       <a href="#topo" class="nav__brand" aria-label="Samara Mattos, voltar ao início">
-        <span class="monogram" aria-hidden="true">SM</span>
+        <svg class="mark" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M30 104 V54 A30 30 0 0 1 90 54 V104"/><path d="M20 104 H100"/></g><text x="60" y="90" text-anchor="middle">Sm</text></svg>
         <span class="nav__name">Samara Mattos</span>
       </a>
       <nav class="nav__links" aria-label="Principal">
@@ -100,12 +103,8 @@
 
       <div class="hero__media reveal">
         <figure class="frame frame--arch" data-photo="hero">
-          <!-- Substituir por: <img src="assets/img/hero.webp" alt="Samara Mattos em editorial de moda" width="900" height="1200" fetchpriority="high"> -->
-          <div class="ph" role="img" aria-label="Retrato editorial de Samara Mattos (foto em breve)">
-            <span class="ph__mono">SM</span>
-            <span class="ph__label">Retrato editorial</span>
-          </div>
-        </figure>
+            <img src="assets/img/hero.webp" alt="Samara Mattos de blazer vermelho em editorial de moda" width="1000" height="1333" fetchpriority="high" decoding="async">
+          </figure>
         <div class="hero__badge" aria-hidden="true">
           <svg viewBox="0 0 200 200" class="badge-ring">
             <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
@@ -150,15 +149,11 @@
     <section class="section about" id="sobre">
       <div class="about__media reveal">
         <figure class="frame frame--tall" data-photo="sobre">
-          <div class="ph ph--sand" role="img" aria-label="Samara Mattos em bastidores (foto em breve)">
-            <span class="ph__label">Bastidores</span>
-          </div>
-        </figure>
+            <img src="assets/img/sobre.webp" alt="Retrato de Samara Mattos com corset floral e acessórios prata" width="900" height="1125" loading="lazy" decoding="async">
+          </figure>
         <figure class="frame frame--small" data-photo="sobre-2">
-          <div class="ph ph--wine" role="img" aria-label="Samara em provador de moda (foto em breve)">
-            <span class="ph__label">Provador</span>
-          </div>
-        </figure>
+            <img src="assets/img/sobre-2.webp" alt="Samara em provador de vestido vermelho na loja Amale" width="600" height="750" loading="lazy" decoding="async">
+          </figure>
       </div>
       <div class="about__text">
         <p class="eyebrow reveal">01 · Sobre</p>
@@ -291,8 +286,9 @@
 
       <div class="case-list">
         <article class="case reveal">
-          <figure class="frame case__media" data-photo="case-amale">
-            <div class="ph ph--sand" role="img" aria-label="Provador Amale (foto em breve)"><span class="ph__label">Amale</span></div>
+          <figure class="frame case__media case__media--duo" data-photo="case-amale">
+            <img src="assets/img/case-amale.webp" alt="Samara em provador da Amale com top branco e calça jeans" width="1000" height="1250" loading="lazy" decoding="async">
+            <img class="case__inset" src="assets/img/case-amale-2.webp" alt="Look jeans e top branco na loja Amale" width="600" height="750" loading="lazy" decoding="async">
           </figure>
           <div class="case__body">
             <p class="case__meta">Moda feminina · Provador mensal</p>
@@ -305,7 +301,7 @@
 
         <article class="case case--rev reveal">
           <figure class="frame case__media" data-photo="case-dynamo">
-            <div class="ph ph--wine" role="img" aria-label="Campanha Dynamo (foto em breve)"><span class="ph__label">Dynamo</span></div>
+            <img src="assets/img/case-dynamo.webp" alt="Samara apresentando produto Dynamo Hair Professional" width="1000" height="1250" loading="lazy" decoding="async">
           </figure>
           <div class="case__body">
             <p class="case__meta">Beleza · Produtos para cabelo · Modelo &amp; influência</p>
@@ -318,7 +314,7 @@
 
         <article class="case reveal">
           <figure class="frame case__media" data-photo="case-penaareia">
-            <div class="ph ph--sand" role="img" aria-label="Pé na Areia moda praia (foto em breve)"><span class="ph__label">Pé na Areia</span></div>
+            <img src="assets/img/case-penaareia.webp" alt="Samara com maiô e saída de praia da Pé na Areia" width="1000" height="1250" loading="lazy" decoding="async">
           </figure>
           <div class="case__body">
             <p class="case__meta">Moda praia · Hortolândia</p>
@@ -331,7 +327,7 @@
 
         <article class="case case--rev reveal">
           <figure class="frame case__media" data-photo="case-lelita">
-            <div class="ph ph--wine" role="img" aria-label="Lelita Semijoias (foto em breve)"><span class="ph__label">Lelita Semijoias</span></div>
+            <img src="assets/img/case-lelita.webp" alt="Samara mostrando anéis e colares da Lelita Semijoias" width="1000" height="1250" loading="lazy" decoding="async">
           </figure>
           <div class="case__body">
             <p class="case__meta">Semijoias · Sumaré · Provador mensal</p>
@@ -354,21 +350,35 @@
       </div>
       <div class="reel-grid">
         <a class="reel reveal" href="https://www.instagram.com/reel/DfqFJKYslLM/" target="_blank" rel="noopener" data-photo="reel-1" aria-label="Reel Pé na Areia no Instagram">
-          <div class="ph ph--sand"><span class="ph__play" aria-hidden="true">▶</span></div>
+          <video class="reel__video" muted loop playsinline preload="none" poster="assets/video/v01-capa.jpg" aria-hidden="true"><source src="assets/video/v01.mp4" type="video/mp4"></video>
+          <span class="reel__ig" aria-hidden="true">↗</span>
           <span class="reel__cap">Pé na Areia · Trend</span>
         </a>
         <a class="reel reveal" href="https://www.instagram.com/reel/DgYaK8HIxcr/" target="_blank" rel="noopener" data-photo="reel-2" aria-label="Reel Dynamo Hair no Instagram">
-          <div class="ph ph--wine"><span class="ph__play" aria-hidden="true">▶</span></div>
+          <video class="reel__video" muted loop playsinline preload="none" poster="assets/video/v02-capa.jpg" aria-hidden="true"><source src="assets/video/v02.mp4" type="video/mp4"></video>
+          <span class="reel__ig" aria-hidden="true">↗</span>
           <span class="reel__cap">Dynamo Hair · Produto</span>
         </a>
         <a class="reel reveal" href="https://www.instagram.com/reel/DgYGv3ORhEP/" target="_blank" rel="noopener" data-photo="reel-3" aria-label="Reel Lelita Semijoias no Instagram">
-          <div class="ph ph--sand"><span class="ph__play" aria-hidden="true">▶</span></div>
+          <video class="reel__video" muted loop playsinline preload="none" poster="assets/video/v03-capa.jpg" aria-hidden="true"><source src="assets/video/v03.mp4" type="video/mp4"></video>
+          <span class="reel__ig" aria-hidden="true">↗</span>
           <span class="reel__cap">Lelita · Semijoias</span>
         </a>
         <a class="reel reveal" href="https://www.instagram.com/p/Dfu1qnalfO8/" target="_blank" rel="noopener" data-photo="reel-4" aria-label="Provador Amale no Instagram">
-          <div class="ph ph--wine"><span class="ph__play" aria-hidden="true">✦</span></div>
+          <video class="reel__video" muted loop playsinline preload="none" poster="assets/video/v04-capa.jpg" aria-hidden="true"><source src="assets/video/v04.mp4" type="video/mp4"></video>
+          <span class="reel__ig" aria-hidden="true">↗</span>
           <span class="reel__cap">Amale · Provador</span>
         </a>
+      </div>
+      <div class="gal">
+        <button class="gal__item reveal" type="button" data-full="assets/img/g01.webp" aria-label="Ampliar foto: Look azul claro de cropped e calça em editorial de rua"><img src="assets/img/g01.webp" alt="Look azul claro de cropped e calça em editorial de rua" width="800" height="1000" loading="lazy" decoding="async"></button>
+        <button class="gal__item reveal" type="button" data-full="assets/img/g02.webp" aria-label="Ampliar foto: Vestido preto canelado em provador de loja"><img src="assets/img/g02.webp" alt="Vestido preto canelado em provador de loja" width="800" height="1000" loading="lazy" decoding="async"></button>
+        <button class="gal__item reveal" type="button" data-full="assets/img/g03.webp" aria-label="Ampliar foto: Blusa pink e botas caramelo na porta da loja"><img src="assets/img/g03.webp" alt="Blusa pink e botas caramelo na porta da loja" width="800" height="1000" loading="lazy" decoding="async"></button>
+        <button class="gal__item reveal" type="button" data-full="assets/img/g04.webp" aria-label="Ampliar foto: Vestido verde de tricô em ambiente externo"><img src="assets/img/g04.webp" alt="Vestido verde de tricô em ambiente externo" width="800" height="1000" loading="lazy" decoding="async"></button>
+        <button class="gal__item reveal" type="button" data-full="assets/img/g05.webp" aria-label="Ampliar foto: Conjunto de alfaiataria off white em editorial"><img src="assets/img/g05.webp" alt="Conjunto de alfaiataria off white em editorial" width="800" height="1000" loading="lazy" decoding="async"></button>
+        <button class="gal__item reveal" type="button" data-full="assets/img/g06.webp" aria-label="Ampliar foto: Vestido amarelo de mangas bufantes em vitrine"><img src="assets/img/g06.webp" alt="Vestido amarelo de mangas bufantes em vitrine" width="800" height="1000" loading="lazy" decoding="async"></button>
+        <button class="gal__item reveal" type="button" data-full="assets/img/g07.webp" aria-label="Ampliar foto: Conjunto branco em editorial à beira da piscina"><img src="assets/img/g07.webp" alt="Conjunto branco em editorial à beira da piscina" width="800" height="1000" loading="lazy" decoding="async"></button>
+        <button class="gal__item reveal" type="button" data-full="assets/img/g08.webp" aria-label="Ampliar foto: Conjunto de scrub preto para loja de uniformes"><img src="assets/img/g08.webp" alt="Conjunto de scrub preto para loja de uniformes" width="800" height="1000" loading="lazy" decoding="async"></button>
       </div>
     </section>
 
@@ -379,11 +389,11 @@
         <h2 class="h2 reveal">Quem já <em>confiou.</em></h2>
       </div>
       <ul class="brand-wall">
-        <li class="brand brand--star reveal">Amale</li>
-        <li class="brand brand--star reveal">Cambuí Outlet</li>
+        <li class="brand brand--star reveal brand--logo"><img src="assets/img/marcas/amale.jpg" alt="" width="150" height="150" loading="lazy" decoding="async"><span>Amale</span></li>
+        <li class="brand brand--star reveal brand--logo"><img src="assets/img/marcas/cambui-outlet.jpg" alt="" width="150" height="150" loading="lazy" decoding="async"><span>Cambuí Outlet</span></li>
         <li class="brand reveal">Ellen Marques Boutique</li>
         <li class="brand reveal">Lelita Semijoias</li>
-        <li class="brand reveal">Dynamo Hair</li>
+        <li class="brand reveal brand--logo"><img src="assets/img/marcas/dynamo.jpg" alt="" width="150" height="150" loading="lazy" decoding="async"><span>Dynamo Hair</span></li>
         <li class="brand reveal">Pé na Areia Beachwear</li>
         <li class="brand reveal">Use Maria Pitanga</li>
         <li class="brand reveal">Bella Moda Fitness</li>
@@ -446,8 +456,13 @@
     </section>
   </main>
 
+  <dialog class="lightbox" aria-label="Foto ampliada">
+    <img src="" alt="">
+    <button class="lightbox__close" type="button" aria-label="Fechar">×</button>
+  </dialog>
+
   <footer class="footer">
-    <span class="monogram monogram--sm" aria-hidden="true">SM</span>
+    <svg class="mark mark--sm" viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><path d="M30 104 V54 A30 30 0 0 1 90 54 V104"/><path d="M20 104 H100"/></g><text x="60" y="90" text-anchor="middle">Sm</text></svg>
     <p>© <span class="js-year">2026</span> Samara Mattos · Hortolândia, SP</p>
     <a href="#topo" class="link">Voltar ao topo ↑</a>
   </footer>

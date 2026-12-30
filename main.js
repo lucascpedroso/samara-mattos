@@ -108,3 +108,30 @@ document.querySelectorAll('a[href="#topo"]').forEach((a) =>
     history.replaceState(null, "", location.pathname);
   })
 );
+
+/* ---------- Vídeos: tocam só quando visíveis ---------- */
+const videos = document.querySelectorAll(".reel__video");
+if (!reduce && "IntersectionObserver" in window) {
+  const vio = new IntersectionObserver((entries) => {
+    entries.forEach(({ target: v, isIntersecting }) => {
+      if (isIntersecting) { v.preload = "auto"; v.play().catch(() => {}); } else { v.pause(); }
+    });
+  }, { threshold: 0.35 });
+  videos.forEach((v) => vio.observe(v));
+}
+
+/* ---------- Galeria: lightbox ---------- */
+const lightbox = document.querySelector(".lightbox");
+if (lightbox && typeof lightbox.showModal === "function") {
+  const lbImg = lightbox.querySelector("img");
+  document.querySelectorAll(".gal__item").forEach((btn) =>
+    btn.addEventListener("click", () => {
+      const src = btn.querySelector("img");
+      lbImg.src = btn.dataset.full;
+      lbImg.alt = src.alt;
+      lightbox.showModal();
+    })
+  );
+  lightbox.querySelector(".lightbox__close").addEventListener("click", () => lightbox.close());
+  lightbox.addEventListener("click", (e) => { if (e.target === lightbox) lightbox.close(); });
+}
